@@ -15,3 +15,5 @@ la virtualizacion es cuando tienes algo fisico y lo virtualizas :V
 
 
 ## Bibliografía
+https://aws.amazon.com/es/what-is/virtualization/
+https://www.redhat.com/es/topics/containers/what-is-docker
